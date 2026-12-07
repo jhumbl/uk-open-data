@@ -1,7 +1,5 @@
 # UK Open Data
 
-*Mercifully Open Source.*
-
 A curation layer over UK public data, built to serve browsers — transport,
 policing, food safety, local government and more, with a London/Westminster
 focus. Every Monday a pipeline re-downloads each publisher's file, tidies
